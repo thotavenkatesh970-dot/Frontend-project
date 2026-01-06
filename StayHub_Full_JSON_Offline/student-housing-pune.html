@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pune – Student Hostels</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="subpage-header">
+      <h1>Pune – Student Hostels</h1>
+      <p>Hostels for students in Pune.</p>
+  </div>
+
+  <section class="room-list"></section>
+
+  <button class="back-btn" onclick="history.back()">⬅ Back</button>
+
+  <script>
+    fetch('data/hostels.json')
+      .then(res => res.json())
+      .then(data => {
+          const hostels = data.hostels.filter(h => h.city === 'Pune');
+          const container = document.querySelector('.room-list');
+          hostels.forEach(h => {
+              container.innerHTML += `
+                  <div class="room-card">
+                      <img src="${h.image}" alt="${h.name}">
+                      <h3>${h.name}</h3>
+                      <p><strong>Price:</strong> ₹${h.price}</p>
+                      <p><strong>Facilities:</strong> ${h.facilities.join(', ')}</p>
+                      <p><strong>Room Type:</strong> ${h.room_type}</p>
+                      <p><strong>Location:</strong> ${h.location}</p>
+                      <button class="card-btn">Book Now</button>
+                  </div>
+              `;
+          });
+      });
+  </script>
+</body>
+</html>

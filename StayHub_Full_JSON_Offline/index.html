@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>StayHub Home</title>
+
+    <!-- BOOTSTRAP -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- ICONS -->
+    <script src="https://kit.fontawesome.com/fac54f0bd8.js" crossorigin="anonymous"></script>
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark Home_page_Section_nav shadow-sm">
+        <a class="navbar-brand font-weight-bold" href="#">STAYHUB</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse text-center" id="navbarNavAltMarkup">
+            <div class="navbar-nav ml-auto">
+                <a class="nav-link active" href="#">Home</a>
+                <a class="nav-link" href="#">Modern Student Housing</a>
+                <a class="nav-link" href="#">Co-living Professionals</a>
+                <a class="nav-link" href="#">Managed Apartments</a>
+                <a class="nav-link" href="login.html">Login</a>
+                <a class="nav-link" href="register.html">Register</a>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- CAROUSEL -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+        </ol>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://t4.ftcdn.net/jpg/06/32/19/51/360_F_632195151_xTnjr4xGYG3oGyHiSWeCLLdWTKIVCpfY.jpg" class="d-block w-100 carousel-img">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://www.mistay.in/travel-blog/content/images/2023/03/nomads-brisbane-hostel-dorm.jpg" class="d-block w-100 carousel-img">
+            </div>
+
+            <div class="carousel-item">
+                <img src="https://uhw.du.ac.in/wp-content/uploads/2022/02/dinning-room-scaled.jpg" class="d-block w-100 carousel-img">
+            </div>
+        </div>
+
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </a>
+
+        <a class="carousel-control-next" href="#carouselExampleIndicators" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </a>
+    </div>
+
+    <!-- FEATURES GRID -->
+  <!-- FEATURES GRID -->
+    <div class="container mt-4">
+    <div class="row">
+
+        <!-- STUDENT HOUSING -->
+        <div class="col-12 col-md-4 mb-4">
+            <div class="feature-card">
+                <img src="https://thumbs.dreamstime.com/b/flat-vector-illustration-girls-living-dorm-room-bunk-bed-illustrations-websites-landing-pages-mobile-apps-posters-390958963.jpg"
+                     class="feature-img">
+                <h3>Modern Student Housing</h3>
+                <p>Live Better. Study Better.</p>
+                <button class="btn explore-btn" onclick="openCategory('student')">
+                    Explore <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- CO-LIVING -->
+        <div class="col-12 col-md-4 mb-4">
+            <div class="feature-card">
+                <img src="https://www.btroomer.com/panel/img/exploring-benefits-of-co-living-pgs-delhi-young-professionals-1716964010.jpg"
+                     class="feature-img">
+                <h3>Co-living Professionals</h3>
+                <p>A modern living space for professionals.</p>
+                <button class="btn explore-btn" onclick="openCategory('coliving')">
+                    Explore <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- MANAGED APARTMENTS -->
+        <div class="col-12 col-md-4 mb-4">
+            <div class="feature-card">
+                <img src="https://png.pngtree.com/png-vector/20250821/ourlarge/pngtree-modern-apartment-building-uv-flat-illustration-png-image_17256328.png"
+                     class="feature-img apartment-img">
+                <h3>Managed Apartments</h3>
+                <p>Live Better in furnished premium apartments.</p>
+                <button class="btn explore-btn" onclick="openCategory('apartment')">
+                    Explore <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="container py-4">
+
+            <div class="row">
+
+                <!-- Brand -->
+                <div class="col-md-4 mb-3">
+                    <h4 class="footer-brand">STAYHUB</h4>
+                    <p>Your trusted partner for Student Housing and Co-Living.</p>
+
+                    <div class="social-icons mt-2">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Student Housing</a></li>
+                        <li><a href="#">Co-living</a></li>
+                        <li><a href="#">Managed Apartments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div class="col-md-4 mb-3">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <p><i class="fa-solid fa-envelope"></i> support@stayhub.com</p>
+                    <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Hyderabad, India</p>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <div class="text-center">
+                <p class="mb-0">© 2025 StayHub. All Rights Reserved.</p>
+            </div>
+            <script>
+                function openCategory(type) {
+
+                    if (type === 'student') {
+                        window.location.href = "student-housing.html";
+                    } 
+                    
+                    else if (type === 'coliving') {
+                         window.location.href = "coliving-professionals.html";
+                    } 
+                    
+                    else if (type === 'apartment') {
+                        alert("🏢 Managed apartments will be available shortly!");
+                    }
+                }
+                </script>
+
+
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,208 @@
+{
+  "hostels": [
+    {
+      "id": 1,
+      "city": "Hyderabad",
+      "name": "KPHB Boys Hostel",
+      "price": 6500,
+      "facilities": ["WiFi", "Food", "Laundry", "Hot Water"],
+      "room_type": "2/3 Sharing",
+      "location": "KPHB Phase 3",
+      "image": "images/hostel1.jpg"
+    },
+    {
+      "id": 2,
+      "city": "Hyderabad",
+      "name": "Ameerpet Girls PG",
+      "price": 5800,
+      "facilities": ["CCTV", "Food", "Attached Bath"],
+      "room_type": "2/3/4 Sharing",
+      "location": "Ameerpet Metro",
+      "image": "images/hostel2.jpg"
+    },
+    {
+      "id": 3,
+      "city": "Hyderabad",
+      "name": "Madhapur Student Residency",
+      "price": 7500,
+      "facilities": ["AC", "Study Table", "Cupboard", "Food"],
+      "room_type": "Single/Double",
+      "location": "Madhapur",
+      "image": "images/hostel3.jpg"
+    },
+    {
+      "id": 13,
+      "city": "Hyderabad",
+      "name": "Gachibowli Elite PG",
+      "price": 8200,
+      "facilities": ["AC", "WiFi", "Food", "Power Backup"],
+      "room_type": "Single/Double",
+      "location": "Gachibowli",
+      "image": "images/hostel4.jpg"
+    },
+    {
+      "id": 14,
+      "city": "Hyderabad",
+      "name": "Uppal Student Stay",
+      "price": 5200,
+      "facilities": ["WiFi", "Food"],
+      "room_type": "3/4 Sharing",
+      "location": "Uppal",
+      "image": "images/hostel5.jpg"
+    },
+
+    {
+      "id": 4,
+      "city": "Bengaluru",
+      "name": "Koramangala Student PG",
+      "price": 8000,
+      "facilities": ["AC", "WiFi", "24/7 Water"],
+      "room_type": "2 Sharing",
+      "location": "Koramangala 6th Block",
+      "image": "images/hostel7.jpg"
+    },
+    {
+      "id": 5,
+      "city": "Bengaluru",
+      "name": "BTM Boys Hostel",
+      "price": 6000,
+      "facilities": ["Laundry", "CCTV", "Food"],
+      "room_type": "3 Sharing",
+      "location": "BTM Layout Stage 2",
+      "image": "images/hostel8.jpg"
+    },
+    {
+      "id": 6,
+      "city": "Bengaluru",
+      "name": "Electronic City Hostel",
+      "price": 7200,
+      "facilities": ["Cleaning", "WiFi", "Food"],
+      "room_type": "Single/Double",
+      "location": "Electronic City Phase 1",
+      "image": "images/hostel9.jpg"
+    },
+    {
+      "id": 15,
+      "city": "Bengaluru",
+      "name": "Whitefield Premium PG",
+      "price": 8500,
+      "facilities": ["AC", "WiFi", "Gym", "Food"],
+      "room_type": "Single",
+      "location": "Whitefield",
+      "image": "images/hostel10.jpg"
+    },
+    {
+      "id": 19,
+      "city": "Bengaluru",
+      "name": "HSR Layout Student Stay",
+      "price": 7400,
+      "facilities": ["WiFi", "Food", "Laundry"],
+      "room_type": "2 Sharing",
+      "location": "HSR Layout",
+      "image": "images/hostel11.jpg"
+    },
+
+    {
+      "id": 7,
+      "city": "Chennai",
+      "name": "OMR Student PG",
+      "price": 7000,
+      "facilities": ["WiFi", "Food", "Housekeeping"],
+      "room_type": "2/3 Sharing",
+      "location": "OMR Thoraipakkam",
+      "image": "images/hostel12.jpg"
+    },
+    {
+      "id": 8,
+      "city": "Chennai",
+      "name": "Velachery Student Hostel",
+      "price": 6200,
+      "facilities": ["Study Table", "Security", "WiFi"],
+      "room_type": "3/4 Sharing",
+      "location": "Velachery",
+      "image": "images/hostel13.jpg"
+    },
+    {
+      "id": 9,
+      "city": "Chennai",
+      "name": "Guindy Boys PG",
+      "price": 6800,
+      "facilities": ["CCTV", "Food", "Cleaning"],
+      "room_type": "Double/Triple",
+      "location": "Guindy",
+      "image": "images/hostel14.jpg"
+    },
+    {
+      "id": 16,
+      "city": "Chennai",
+      "name": "Tambaram Budget Stay",
+      "price": 4800,
+      "facilities": ["Food", "WiFi"],
+      "room_type": "4 Sharing",
+      "location": "Tambaram",
+      "image": "images/hostel15.jpg"
+    },
+
+    {
+      "id": 10,
+      "city": "Pune",
+      "name": "Viman Nagar Students Stay",
+      "price": 7000,
+      "facilities": ["Food", "AC", "WiFi"],
+      "room_type": "Single/Double",
+      "location": "Viman Nagar Road",
+      "image": "images/hostel16.jpg"
+    },
+    {
+      "id": 11,
+      "city": "Pune",
+      "name": "Hinjewadi Boys Hostel",
+      "price": 6500,
+      "facilities": ["WiFi", "Food", "Laundry"],
+      "room_type": "3 Sharing",
+      "location": "Hinjewadi Phase 2",
+      "image": "images/hostel17.jpg"
+    },
+    {
+      "id": 12,
+      "city": "Pune",
+      "name": "Kothrud Student PG",
+      "price": 5800,
+      "facilities": ["Food", "WiFi", "Non-AC"],
+      "room_type": "2/3 Sharing",
+      "location": "Kothrud Depot",
+      "image": "images/hostel18.jpg"
+    },
+    {
+      "id": 17,
+      "city": "Pune",
+      "name": "Wakad Executive PG",
+      "price": 7800,
+      "facilities": ["AC", "WiFi", "Food", "Parking"],
+      "room_type": "Single/Double",
+      "location": "Wakad",
+      "image": "images/hostel19.jpg"
+    },
+    {
+      "id": 20,
+      "city": "Pune",
+      "name": "Baner Student Hostel",
+      "price": 7200,
+      "facilities": ["Food", "WiFi", "Power Backup"],
+      "room_type": "2/3 Sharing",
+      "location": "Baner",
+      "image": "images/hostel20.jpg"
+    },
+
+    {
+      "id": 18,
+      "city": "Hyderabad",
+      "name": "Secunderabad Student PG",
+      "price": 6000,
+      "facilities": ["WiFi", "Food", "Security"],
+      "room_type": "2/3 Sharing",
+      "location": "Secunderabad",
+      "image": "images/hostel6.jpg"
+    }
+  ]
+}

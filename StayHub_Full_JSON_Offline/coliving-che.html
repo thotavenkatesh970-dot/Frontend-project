@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html><head><title>Chennai Co-living</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="subpage-header"><h1>Chennai – Co-living</h1></div>
+<section class="room-list" id="list"></section>
+<button class="back-btn" onclick="history.back()">⬅ Back</button>
+<script>
+fetch('data/hostels.json').then(r=>r.json()).then(d=>{
+d.hostels.filter(h=>h.city==="Chennai"&&h.price>=7000).forEach(h=>{
+list.innerHTML+=`<div class="room-card"><img src="${h.image}"><h3>${h.name}</h3><p>₹ ${h.price}</p><p>${h.location}</p><button class="card-btn">Visit</button></div>`;
+});
+});
+</script>
+</body></html>
